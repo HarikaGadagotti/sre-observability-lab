@@ -216,7 +216,6 @@ Only run `terraform apply` if you intentionally want to provision cloud resource
 - Add Kubernetes-native service discovery for Prometheus.
 - Connect Jenkins to an end-to-end build, test, and deployment workflow.
 - Add repeatable load tests and performance comparisons.
-- Add screenshots of the Grafana dashboard, Prometheus alerts, and HPA scaling.
 - Extend automated checks for the Kubernetes manifests and CI/CD pipeline.
 
 This project was tested locally using Docker Compose and a Kind Kubernetes cluster. GCP deployment is optional and has not been claimed as completed.
